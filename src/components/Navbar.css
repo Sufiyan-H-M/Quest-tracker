@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Helvetica, sans-serif;
+}
+
+nav{
+    width: 100%;
+    background: linear-gradient(to right, rgb(123, 222, 216),rgb(74, 225, 169) );
+    height: 8vh;
+    display: flex;
+    gap: 8px;
+    justify-content:end;
+    align-items: center;
+}
+
+nav p{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    padding: 1rem;
+}
+
+nav p:hover{
+    background-color: #9448BC;
+}
+
+a.nav-links{
+    text-decoration: none !important;
+}
+
+nav h1{
+    margin-right: auto;
+    margin-left: auto;
+    color: #9448BC;
+}
